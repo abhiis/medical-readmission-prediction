@@ -1,0 +1,22 @@
+artifact_path: file:///C:/Dev/Data%20Science/projects/02_readmission_prediction/mlruns/124832898331048315/models/m-f18e32d849bc4c6cb2d4bd033a30e432/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.10
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.2
+mlflow_version: 3.4.0
+model_id: m-f18e32d849bc4c6cb2d4bd033a30e432
+model_size_bytes: 4909415
+model_uuid: m-f18e32d849bc4c6cb2d4bd033a30e432
+prompts: null
+run_id: 548bc0a467cd4c33b20d6757808dfd53
+utc_time_created: '2025-09-23 02:21:27.591443'

@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Dev/Data%20Science/projects/02_readmission_prediction/mlruns/124832898331048315/models/m-42d02cee53654f209aa027170c0773d3/artifacts
+creation_timestamp: 1758594092167
+experiment_id: '124832898331048315'
+last_updated_timestamp: 1758594095068
+model_id: m-42d02cee53654f209aa027170c0773d3
+model_type: null
+name: xgboost_model
+source_run_id: ac87debe8cdc40d89c4a3fd68d0ce543
+status: 2
+status_message: null

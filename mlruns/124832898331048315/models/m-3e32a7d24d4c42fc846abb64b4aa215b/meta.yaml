@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Dev/Data%20Science/projects/02_readmission_prediction/mlruns/124832898331048315/models/m-3e32a7d24d4c42fc846abb64b4aa215b/artifacts
+creation_timestamp: 1758594115314
+experiment_id: '124832898331048315'
+last_updated_timestamp: 1758594117460
+model_id: m-3e32a7d24d4c42fc846abb64b4aa215b
+model_type: null
+name: logistic_regression_model
+source_run_id: b5a2d6e99b8e493d8a808f1b5f28e707
+status: 2
+status_message: null

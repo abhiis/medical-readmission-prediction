@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Dev/Data%20Science/projects/02_readmission_prediction/mlruns/124832898331048315/548bc0a467cd4c33b20d6757808dfd53/artifacts
+end_time: 1758594090594
+entry_point_name: ''
+experiment_id: '124832898331048315'
+lifecycle_stage: active
+run_id: 548bc0a467cd4c33b20d6757808dfd53
+run_name: random_forest_optimized
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758594082219
+status: 3
+tags: []
+user_id: Abhiis

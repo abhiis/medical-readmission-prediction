@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Dev/Data%20Science/projects/02_readmission_prediction/mlruns/124832898331048315/models/m-5dff0b931af04e0f982f76befc1f6f32/artifacts
+creation_timestamp: 1758591411484
+experiment_id: '124832898331048315'
+last_updated_timestamp: 1758591421589
+model_id: m-5dff0b931af04e0f982f76befc1f6f32
+model_type: null
+name: random_forest_model
+source_run_id: 0293ba86eb33480db96205f1ee5b0a4a
+status: 2
+status_message: null
